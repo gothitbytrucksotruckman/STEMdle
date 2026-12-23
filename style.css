@@ -195,8 +195,8 @@ main {
     width: auto;
 }
 
-.header-spacer {
-    width: 44px;
+#theme-btn .icon {
+    animation: icon-turn 0.45s var(--spring);
 }
 
 .site-footer {
@@ -1092,6 +1092,10 @@ dialog p {
 
 @keyframes pop {
     from { transform: scale(0.5); }
+}
+
+@keyframes icon-turn {
+    from { transform: rotate(-90deg) scale(0.4); }
 }
 
 @keyframes dialog-in {

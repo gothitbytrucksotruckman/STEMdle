@@ -112,7 +112,10 @@ const isDark = () =>
 
 function syncThemeBtn() {
   const dark = isDark();
-  $('theme-btn').innerHTML = `${icon(dark ? 'sun' : 'moon')}<span>${dark ? 'Light' : 'Dark'} mode</span>`;
+  const label = `Switch to ${dark ? 'light' : 'dark'} mode`;
+  $('theme-btn').innerHTML = icon(dark ? 'sun' : 'moon');
+  $('theme-btn').setAttribute('aria-label', label);
+  $('theme-btn').title = label;
 }
 
 $('theme-btn').addEventListener('click', () => {

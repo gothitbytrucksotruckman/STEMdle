@@ -9,7 +9,7 @@
         "A separation process that exploits differences in boiling points",
         "How crude oil is separated into petrol, diesel, and kerosene at a refinery",
         "The mixture is heated; the more volatile component vaporises first and is condensed separately",
-        "Fractional distillation uses a column to separate components with close boiling points",
+        "The mixture is heated; the vapour is richer in the more volatile component and is condensed separately",
         "Also used to produce spirits — the basis of every whisky and vodka production process"
       ]
     },
@@ -118,7 +118,7 @@
         "The reaction hasn't stopped — both directions proceed at the same rate",
         "Described by an equilibrium constant K — large K means products dominate",
         "Le Chatelier's principle: disturb the equilibrium and it shifts to counteract the disturbance",
-        "Temperature, pressure, and concentration changes all shift equilibrium position"
+        "Changes in temperature, concentration and (for many gas reactions) pressure can all shift its position"
       ]
     },
     {
@@ -175,7 +175,7 @@
       "searchTags": ["ph", "acidity", "alkalinity", "hydrogen ion"],
       "hints": [
         "A scale measuring the acidity or alkalinity of a solution",
-        "Ranges from 0 (most acidic) to 14 (most alkaline), with 7 being neutral",
+        "Usually quoted from 0 (most acidic) to 14 (most alkaline), with 7 being neutral at 25 °C",
         "Each unit represents a tenfold change in hydrogen ion concentration",
         "Critical in fermentation, water treatment, and pharmaceutical manufacturing",
         "Defined as −log₁₀[H⁺], where [H⁺] is the molar concentration of hydrogen ions"
@@ -223,7 +223,7 @@
       "searchTags": ["adiabatic", "adiabatic process", "adiabatic temperature"],
       "hints": [
         "A process that occurs without heat exchange with the surroundings",
-        "The system's temperature changes come only from internal energy changes",
+        "Any temperature change comes from work being done, not from heating or cooling",
         "Rapid compression of gas is approximately adiabatic — diesel engine ignition exploits this",
         "The adiabatic flame temperature is the maximum temperature a fuel can reach on combustion",
         "From Greek: 'not passable' — heat cannot pass through the system boundary"
@@ -286,7 +286,7 @@
         "The thermal equivalent of a mass balance — based on conservation of energy",
         "Used to size heat exchangers, determine utility requirements, and assess process efficiency",
         "Includes sensible heat, latent heat, and heat of reaction",
-        "For steady state: energy in + energy generated = energy out + energy accumulated (= 0)"
+        "At steady state: energy in = energy out, counting heat, work and the energy carried by the streams"
       ]
     },
     {
@@ -428,7 +428,7 @@
       "hints": [
         "A mixture that frustrates engineers who want a clean split",
         "Boils at a fixed composition, so the vapour has the same composition as the liquid",
-        "Ethanol and water form one at about 95.6% ethanol, which is why plain distillation can't make pure alcohol",
+        "Ethanol and water form one at about 95.6% ethanol by mass, which is why plain distillation can't make pure alcohol",
         "Breaking it requires tricks like adding an entrainer, pressure-swing distillation or molecular sieves",
         "A liquid mixture whose vapour has the same composition as the liquid at a given pressure, so it cannot be separated by ordinary distillation"
       ]
@@ -451,7 +451,7 @@
       "searchTags": ["adsorption", "adsorbent", "activated carbon", "surface adhesion"],
       "hints": [
         "A surface phenomenon, easily mixed up with a similar-sounding process",
-        "Molecules stick to the exterior of a solid rather than dissolving into it",
+        "Molecules stick to the surface of a solid rather than dissolving into it",
         "Activated carbon and zeolites are popular materials for it thanks to their huge surface areas",
         "Used in gas masks, water purification, and for drying air with silica gel",
         "The accumulation of molecules of a gas or liquid on the surface of a solid; distinct from absorption, where the substance is taken up into the bulk"
@@ -524,7 +524,7 @@
       "hints": [
         "A technology that supplies drinking water to dry regions",
         "Pushes a liquid against its natural direction of flow through a semipermeable barrier",
-        "Pressure must exceed the osmotic pressure of the feed — often 55–80 bar for seawater",
+        "Needs about 55–80 bar for seawater, well above the feed's natural osmotic pressure of roughly 27 bar",
         "Removes salts and small contaminants, and is used in desalination plants and home water purifiers",
         "A membrane process in which applied pressure forces solvent through a semipermeable membrane from the concentrated to the dilute side"
       ]
@@ -534,7 +534,7 @@
       "answer": "Haber Process",
       "searchTags": ["haber process", "haber-bosch", "haber bosch", "ammonia synthesis", "ammonia"],
       "hints": [
-        "An industrial reaction that feeds roughly half the world's population",
+        "An industrial reaction whose fertiliser helps feed roughly half the world's population",
         "Combines two gases over an iron catalyst at high temperature and pressure",
         "Produces a compound for fertiliser, using nitrogen from the air",
         "Typically about 450 °C and 200 bar, a compromise between yield and rate",
@@ -645,7 +645,7 @@
         "A classic laboratory technique",
         "Requires patience near the end",
         "Uses a burette and often a colour-changing indicator",
-        "Finishes at the equivalence point",
+        "Aims for the equivalence point, usually signalled by a sudden colour change",
         "Finds an unknown concentration by adding a measured volume of a known solution"
       ]
     },
@@ -691,7 +691,7 @@
       "searchTags": ["cooling tower", "cooling towers"],
       "hints": [
         "A large piece of utility equipment on many plants",
-        "The visible plume is water vapour and droplets, not smoke",
+        "The visible plume is condensed water droplets, not smoke",
         "Its limit is the wet-bulb temperature of the air",
         "The hyperbolic concrete type is a symbol of power stations",
         "Rejects waste heat by evaporating a small part of the circulating water"
@@ -730,7 +730,7 @@
         "Its feedwater is treated to prevent scale",
         "Comes in fire-tube and water-tube designs",
         "Regular blowdown removes dissolved solids",
-        "A closed vessel that burns fuel to turn water into steam"
+        "A closed vessel that heats water to make steam, usually by burning fuel"
       ]
     },
     {

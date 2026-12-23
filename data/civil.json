@@ -21,7 +21,7 @@
         "Steel bars embedded in concrete to give it tensile strength",
         "Concrete is strong in compression but weak in tension — this fixes the weakness",
         "The ridged surface (deformations) helps it bond to the surrounding concrete",
-        "Corrosion of this element is the leading cause of concrete structure deterioration",
+        "Corrosion of this element is a leading cause of concrete structure deterioration",
         "Short for reinforcing bar; the combination of it and concrete is called reinforced concrete (RC)"
       ]
     },
@@ -55,8 +55,8 @@
       "searchTags": ["truss", "roof truss", "bridge truss", "warren truss"],
       "hints": [
         "A structural framework made of triangular units",
-        "The triangle is used because it's the only shape that can't be deformed without changing member lengths",
-        "Members carry only axial forces (tension or compression) — no bending",
+        "The triangle is used because it is the only polygon that stays rigid when its corners are pinned joints",
+        "In the ideal model, members carry only axial forces (tension or compression) — no bending",
         "Used in bridges, roof structures, and tower cranes",
         "Common configurations include Pratt, Warren, and Howe trusses"
       ]
@@ -142,7 +142,7 @@
         "Used when surface soils are too weak to support a structure directly",
         "Can be driven (hammered) or bored (drilled) into the ground",
         "Load transfer happens through end bearing at the tip and skin friction along the shaft",
-        "The Marina Bay Sands hotel in Singapore sits on thousands of them"
+        "The Burj Khalifa's concrete raft stands on more than 190 of them, reaching about 50 m deep"
       ]
     },
     {
@@ -321,7 +321,7 @@
         "The analysis of whether a slope will remain in place or fail",
         "A slope fails when shear stresses exceed soil shear strength along a failure surface",
         "Rainfall is the most common trigger — water raises pore pressure and reduces effective strength",
-        "Analysed using methods like Bishop's simplified method or limit equilibrium",
+        "Analysed using limit equilibrium methods, such as Bishop's simplified method",
         "Countermeasures include drainage, soil nailing, retaining walls, and reducing slope angle"
       ]
     },
@@ -333,7 +333,7 @@
         "The branch of civil engineering dealing with the safe and efficient movement of people and goods",
         "Designs road geometries, signal timings, and intersection layouts",
         "Uses traffic counts and flow models to predict congestion",
-        "Level of Service (LOS) A–F is the standard framework for rating road performance",
+        "Level of Service (LOS) A–F is a widely used framework for rating road performance",
         "Roundabouts, grade separations, and dynamic signal control are common tools"
       ]
     },

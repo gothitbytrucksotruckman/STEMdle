@@ -79,7 +79,7 @@
       "searchTags": ["hash table", "hashmap", "hash map", "dictionary"],
       "hints": [
         "A data structure that maps keys to values for extremely fast lookups",
-        "Used under the hood in Python dicts and JavaScript objects",
+        "Used under the hood in Python dicts and Java's HashMap",
         "A hash function determines where each key is stored",
         "Average-case lookup, insert, and delete are all O(1)",
         "Collisions — two keys mapping to the same slot — are handled by chaining or open addressing"
@@ -92,7 +92,7 @@
       "hints": [
         "The core component of an operating system",
         "Manages communication between hardware and software",
-        "Linux is named after it — Linus Torvalds wrote the first version in 1991",
+        "Linux is, strictly speaking, just this part — Linus Torvalds released the first version in 1991",
         "Handles memory management, process scheduling, and device drivers",
         "User programs can't access hardware directly — they make system calls to it"
       ]
@@ -115,8 +115,8 @@
       "searchTags": ["tcp", "transmission control protocol", "tcp/ip"],
       "hints": [
         "A foundational protocol of the internet",
-        "Unlike its sibling UDP, it guarantees delivery and ordering of packets",
-        "Used by HTTP, email, and file transfers where data integrity matters",
+        "Unlike its sibling UDP, it resends lost packets and delivers data in order",
+        "Used by email, file transfers and most web traffic, though HTTP/3 has moved away from it",
         "Establishes connections with a 3-way handshake (SYN, SYN-ACK, ACK)",
         "Stands for Transmission Control Protocol"
       ]
@@ -141,7 +141,7 @@
         "Software that emulates a complete computer inside another computer",
         "Lets you run Linux on a Windows machine without rebooting",
         "Cloud providers like AWS and Azure sell access to thousands of these",
-        "Isolated from the host — a crash inside it doesn't affect the outer system",
+        "Isolated from the host — a crash inside it normally doesn't affect the outer system",
         "Managed by a hypervisor (VMware, VirtualBox, KVM) that allocates host hardware resources"
       ]
     },
@@ -164,9 +164,9 @@
       "hints": [
         "A program that translates source code into another form",
         "Turns human-readable code into machine instructions before the program runs",
-        "GCC, Clang, and javac are well-known examples",
-        "Performs lexing, parsing, optimization, and code generation as separate stages",
-        "Contrast with an interpreter, which executes source code line by line at runtime"
+        "GCC, Clang and rustc are well-known examples",
+        "Typically performs lexing, parsing, optimization, and code generation as separate stages",
+        "Contrast with an interpreter, which runs a program directly instead of producing an executable first"
       ]
     },
     {
@@ -202,7 +202,7 @@
         "Dereferencing one is one of the most common runtime crashes in programming",
         "Tony Hoare called inventing it his 'billion-dollar mistake'",
         "In Java, accessing a field on one throws a NullPointerException",
-        "Modern languages like Rust and Kotlin eliminate it with Option/Maybe types or nullable distinctions"
+        "Languages like Rust and Kotlin guard against it with Option types or nullable distinctions"
       ]
     },
     {
@@ -226,7 +226,7 @@
         "O(1) is constant time, O(n) is linear, O(n²) gets bad fast",
         "Ignores constants — O(2n) and O(n) are considered the same",
         "Used to compare algorithms without running them on specific hardware",
-        "The 'O' comes from 'order of' — formally it describes an upper bound on growth rate"
+        "The 'O' stands for 'order' (German 'Ordnung') — formally it describes an upper bound on growth rate"
       ]
     },
     {
@@ -284,9 +284,9 @@
       "hints": [
         "A procedure for arranging elements in a defined order",
         "One of the most studied categories in computer science",
-        "QuickSort and MergeSort are the workhorses of most standard libraries",
+        "Standard libraries mostly use hybrids such as Timsort (Python) and introsort (many C++ libraries)",
         "Bubble Sort is famous for being simple and famously slow — O(n²)",
-        "The theoretical lower bound for comparison-based versions is O(n log n)"
+        "Comparison-based versions need on the order of n log n comparisons in the worst case — a proven lower bound"
       ]
     },
     {
@@ -319,7 +319,7 @@
       "searchTags": ["debugging", "debug", "debugger"],
       "hints": [
         "The process of identifying and fixing errors in software",
-        "The term originates from a 1947 incident where an actual moth caused a relay failure in a Harvard computer",
+        "A moth found in a relay of Harvard's Mark II computer in 1947 made the word famous, but engineers were already using it",
         "Tools like breakpoints, step-through execution, and watch variables are core techniques",
         "printf/console.log debugging is widely mocked but widely used",
         "A debugger lets you pause a running program and inspect memory, variables, and the call stack at any point"
@@ -333,7 +333,7 @@
         "The maximum rate at which data can be transferred over a network connection",
         "Often confused with latency — high bandwidth doesn't mean low delay",
         "Measured in bits per second (Mbps, Gbps)",
-        "Streaming 4K video requires roughly 25 Mbps",
+        "Streaming 4K video takes roughly 15–20 Mbps, according to Netflix and YouTube",
         "Like a highway's number of lanes — more lanes move more cars simultaneously, but don't reduce the travel time"
       ]
     },
@@ -429,7 +429,7 @@
         "A famous method for finding routes through a network",
         "Named after a Dutch computer scientist, who devised it in 1956",
         "Repeatedly picks the closest unvisited point and updates distances to its neighbours",
-        "Powers map navigation, but fails when connections can have negative costs",
+        "Variants of it help power route planning, but it fails when connections can have negative costs",
         "Finds the shortest path from a source node to all others in a weighted graph with non-negative edges, typically using a priority queue"
       ]
     },
@@ -561,7 +561,7 @@
         "A transport protocol that favours speed over guarantees",
         "Sends messages without first establishing a connection",
         "Packets may arrive out of order, duplicated, or not at all",
-        "Used by video calls, online games and DNS lookups, where a late packet is worse than a lost one",
+        "Used by video calls, online games and DNS lookups, where low delay matters more than guaranteed delivery",
         "User Datagram Protocol — the connectionless, unreliable cousin of TCP"
       ]
     },

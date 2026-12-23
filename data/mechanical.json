@@ -31,7 +31,7 @@
       "searchTags": ["resonance", "natural frequency", "resonant frequency"],
       "hints": [
         "A phenomenon where a system vibrates at maximum amplitude",
-        "The Tacoma Narrows Bridge collapsed in 1940 partly because of it",
+        "Reportedly brought down England's Broughton Suspension Bridge in 1831 as soldiers marched across in step",
         "Occurs when the driving frequency matches the system's natural frequency",
         "Used intentionally in musical instruments to amplify sound",
         "Engineers deliberately design structures to avoid it — or use dampers to suppress it"
@@ -43,7 +43,7 @@
       "searchTags": ["fatigue", "metal fatigue", "fatigue failure", "cyclic loading"],
       "hints": [
         "A type of material failure caused by repeated loading and unloading",
-        "Responsible for roughly 80% of all mechanical failures in service",
+        "Often estimated to cause 80–90% of mechanical failures in service",
         "A crack starts small, grows invisibly with each cycle, then suddenly causes total fracture",
         "The 1954 de Havilland Comet crashes were a landmark case of this failure mode",
         "Characterized by an S-N (Wöhler) curve plotting stress amplitude vs cycles to failure"
@@ -56,7 +56,7 @@
       "hints": [
         "The branch of physics dealing with heat, work, and energy",
         "Its laws govern everything from steam engines to refrigerators",
-        "The second law says entropy of an isolated system always increases",
+        "The second law says the entropy of an isolated system never decreases",
         "Four laws: zeroth (thermal equilibrium), first (energy conservation), second (entropy), third (absolute zero)",
         "The Carnot cycle sets the theoretical maximum efficiency for a heat engine operating between two temperatures"
       ]
@@ -68,9 +68,9 @@
       "hints": [
         "A force that resists relative motion between surfaces in contact",
         "Without it, you couldn't walk, drive, or grip anything",
-        "Static type is greater than kinetic — it takes more force to start sliding than to keep sliding",
+        "Static type is usually greater than kinetic — it takes more force to start sliding than to keep sliding",
         "Characterized by a dimensionless coefficient (μ) specific to each surface pair",
-        "Formula: F = μN, where N is the normal (perpendicular) force between the surfaces"
+        "Formula for sliding surfaces: F = μN, where N is the normal (perpendicular) force between them"
       ]
     },
     {
@@ -82,7 +82,7 @@
         "Below this point, remove the load and the part springs back to its original shape",
         "Above it, the material plastically deforms — it won't return to its original dimensions",
         "A key property engineers use to set safety margins for structural components",
-        "Identified on a stress-strain curve as the point where the linear (elastic) region ends"
+        "Often read off a stress-strain curve with the 0.2% offset method, just past the end of the straight elastic region"
       ]
     },
     {
@@ -103,10 +103,10 @@
       "searchTags": ["bernoulli", "bernoulli principle", "bernoulli equation", "lift"],
       "hints": [
         "A fundamental concept in fluid dynamics",
-        "Explains why airplane wings generate lift",
-        "States that faster-moving fluid has lower pressure",
-        "Also explains the curveball in baseball and why shower curtains blow inward",
-        "Derived from conservation of energy: as fluid speeds up, its pressure drops to compensate"
+        "Used by Pitot tubes to measure an aircraft's airspeed",
+        "States that along a streamline of steady flow, faster-moving fluid has lower pressure",
+        "Venturi meters and old-style carburettors also rely on it",
+        "Named after the Swiss author of Hydrodynamica (1738); it is conservation of energy applied to a flowing fluid"
       ]
     },
     {
@@ -130,7 +130,7 @@
         "Your car radiator is a simple example",
         "Used in power plants, HVAC systems, and chemical refineries",
         "Common designs include shell-and-tube, plate-and-frame, and finned tube",
-        "Effectiveness is measured by how closely the outlet temperatures approach each other relative to the inlet temperature difference"
+        "Effectiveness is the actual heat transferred divided by the maximum that could possibly be transferred"
       ]
     },
     {
@@ -175,7 +175,7 @@
       "searchTags": ["cam", "cam mechanism", "camshaft"],
       "hints": [
         "A rotating or sliding piece that converts rotational motion into linear or oscillatory motion",
-        "Found in every internal combustion engine, controlling the intake and exhaust valves",
+        "Found in most four-stroke engines, where it opens the intake and exhaust valves",
         "Its profile (shape) determines the exact motion of the component it drives",
         "The component it drives is called a follower",
         "Cam timing in engines (valve timing) is critical to performance and is a major tuning parameter"
@@ -247,7 +247,7 @@
       "searchTags": ["weld", "welding", "fusion welding"],
       "hints": [
         "A permanent joint formed by fusing materials, usually metals, together",
-        "Done by melting the base material — sometimes with a filler rod added",
+        "Usually done by melting the base material — sometimes with a filler rod added",
         "Common processes: MIG, TIG, stick (SMAW), and spot welding",
         "Quality is assessed by visual inspection, ultrasonic testing, or X-ray",
         "The heat-affected zone (HAZ) around the joint changes the microstructure and can weaken or harden the material"
@@ -271,7 +271,7 @@
       "searchTags": ["buckling", "euler buckling", "column buckling"],
       "hints": [
         "A sudden sideways deflection of a slender structural element under compressive load",
-        "The failure mode that collapsed thin-walled columns long before the material reaches its yield strength",
+        "Can collapse a slender column long before the material reaches its yield strength",
         "Why structural members are often made hollow or with I-shaped cross-sections rather than solid rods",
         "Euler derived the critical load formula for columns in 1744",
         "Critical load: P_cr = π²EI / (KL)², where E is Young's modulus, I is moment of inertia, L is length, K is end-condition factor"
@@ -283,10 +283,10 @@
       "searchTags": ["efficiency", "mechanical efficiency", "thermal efficiency"],
       "hints": [
         "The ratio of useful output to total input",
-        "Always less than 100% — some energy is always lost, usually as heat",
+        "Always less than 100% in real machines — some energy is always lost, usually as heat",
         "A car engine converts roughly 20–40% of fuel energy into motion; the rest is waste heat",
         "Expressed as a percentage: (useful output / total input) × 100",
-        "The second law of thermodynamics sets an absolute ceiling called the Carnot efficiency"
+        "For heat engines, the second law of thermodynamics sets an absolute ceiling called the Carnot limit"
       ]
     },
     {
@@ -358,7 +358,7 @@
         "Not the same as strength — a material can be hard but brittle",
         "Measured using standardized tests: Rockwell, Brinell, Vickers, and Mohs scales",
         "High hardness improves wear resistance, which is why cutting tools are hardened",
-        "In metals, it correlates roughly with tensile strength — Brinell hardness × 3.45 ≈ UTS in MPa"
+        "In steels, it correlates roughly with tensile strength — Brinell number × 3.45 ≈ UTS in MPa"
       ]
     },
     {
@@ -429,7 +429,7 @@
         "A machine that adds energy to a fluid",
         "Driven by a motor, it moves liquids from low to high pressure or elevation",
         "Centrifugal and positive-displacement types are the two major families",
-        "Performance is shown on a curve of head versus flow rate, and running it dry or letting it cavitate destroys it",
+        "Performance is shown on a curve of head versus flow rate, and running it dry or letting it cavitate can destroy it",
         "A mechanical device that moves liquids by adding pressure or flow, such as a centrifugal or reciprocating pump"
       ]
     },
@@ -465,7 +465,7 @@
         "The power source behind most cars for over a century",
         "Burns fuel inside the machine itself, rather than in an external boiler",
         "Pistons move up and down in cylinders, turning a crankshaft",
-        "Petrol versions follow the four-stroke intake, compression, power, exhaust sequence",
+        "Most petrol versions follow the four-stroke intake, compression, power, exhaust sequence",
         "A heat engine where fuel combustion occurs in a combustion chamber inside the engine; gasoline (Otto) and diesel versions are the most common"
       ]
     },

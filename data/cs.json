@@ -600,6 +600,246 @@
         "Learns by comparing its output to the right answer and adjusting through backpropagation",
         "A machine-learning model of interconnected artificial neurons; stacking many layers is called deep learning, as used in image recognition and chatbots"
       ]
+    },
+    {
+      "number": 51,
+      "answer": "Regular Expression",
+      "searchTags": ["regular expression", "regex", "regexp"],
+      "hints": [
+        "A compact way to describe what a piece of text should look like",
+        "Often used to validate form fields or power find-and-replace",
+        "Built from literals, character classes, anchors and quantifiers",
+        "Tools like grep are built around it, and careless ones can backtrack catastrophically",
+        "Usually shortened to regex: a pattern such as ^[a-z]+\\d*$ used to match strings"
+      ]
+    },
+    {
+      "number": 52,
+      "answer": "Breadth-First Search",
+      "searchTags": ["breadth-first search", "breadth first search", "bfs"],
+      "hints": [
+        "A systematic way to visit everything reachable from a starting point",
+        "Explores in expanding rings, nearest first",
+        "Uses a queue to remember what to visit next",
+        "Finds the shortest path in an unweighted graph",
+        "Abbreviated BFS: visits all neighbours at one depth before moving to the next, unlike DFS"
+      ]
+    },
+    {
+      "number": 53,
+      "answer": "Greedy Algorithm",
+      "searchTags": ["greedy algorithm", "greedy"],
+      "hints": [
+        "A problem-solving strategy that never looks back",
+        "It is quick and simple, but not always optimal",
+        "Making change with the largest coin first is the everyday example",
+        "Huffman coding and Kruskal's minimum spanning tree both use this strategy",
+        "Takes the locally best choice at each step and hopes it leads to the global best"
+      ]
+    },
+    {
+      "number": 54,
+      "answer": "Trie",
+      "searchTags": ["trie", "prefix tree"],
+      "hints": [
+        "A tree-shaped data structure",
+        "Commonly sits behind autocomplete and spell checkers",
+        "Lookup time depends on the length of the key, not on how many keys are stored",
+        "Each edge represents one character, so words with the same beginning share a path",
+        "Also called a prefix tree; its name comes from the middle of the word \"retrieval\""
+      ]
+    },
+    {
+      "number": 55,
+      "answer": "Cookie",
+      "searchTags": ["cookie", "cookies", "http cookie", "browser cookie"],
+      "hints": [
+        "A small piece of data kept on the user's device",
+        "Lets a website remember you between requests",
+        "Has attributes such as Secure, HttpOnly and SameSite",
+        "The third-party kind is used for ad tracking, which is why consent banners exist",
+        "Sent by a server with the Set-Cookie header; shares its name with a baked snack"
+      ]
+    },
+    {
+      "number": 56,
+      "answer": "Race Condition",
+      "searchTags": ["race condition", "race", "data race"],
+      "hints": [
+        "A bug that may vanish the moment you try to reproduce it",
+        "The outcome depends on timing you do not control",
+        "Two threads incrementing the same counter without protection is the textbook case",
+        "Fixed with locks, atomic operations or by avoiding shared state",
+        "Happens when concurrent operations \"compete\" and the result depends on which finishes first"
+      ]
+    },
+    {
+      "number": 57,
+      "answer": "Foreign Key",
+      "searchTags": ["foreign key", "fk"],
+      "hints": [
+        "A concept that links information stored in different places",
+        "Found in relational databases",
+        "Prevents orphaned rows by enforcing referential integrity",
+        "An orders table might use one to say which customer placed each order",
+        "A column that references the primary key of another table"
+      ]
+    },
+    {
+      "number": 58,
+      "answer": "Transaction",
+      "searchTags": ["transaction", "database transaction", "acid"],
+      "hints": [
+        "A way to group several steps into one unit",
+        "Moving money between two bank accounts is the classic example",
+        "Either every step takes effect or none of them do",
+        "Ends with a COMMIT or a ROLLBACK",
+        "A database unit of work that satisfies the ACID properties"
+      ]
+    },
+    {
+      "number": 59,
+      "answer": "Phishing",
+      "searchTags": ["phishing", "spear phishing"],
+      "hints": [
+        "An attack that targets people rather than software",
+        "Often creates a false sense of urgency",
+        "Checking the sender's address and the link's real domain helps you spot it",
+        "The \"spear\" version is tailored to one specific victim",
+        "Fraudulent messages that pose as a trusted party to steal credentials; sounds like a hobby with a rod"
+      ]
+    },
+    {
+      "number": 60,
+      "answer": "Public-Key Cryptography",
+      "searchTags": ["public-key cryptography", "public key cryptography", "asymmetric encryption", "asymmetric cryptography", "rsa"],
+      "hints": [
+        "A security idea that solved the problem of sharing secrets with strangers",
+        "Much slower than its symmetric counterpart, so the two are often combined",
+        "Makes digital signatures possible",
+        "RSA and elliptic curves are well-known examples",
+        "Uses a pair of keys: one shared openly to encrypt, one kept private to decrypt"
+      ]
+    },
+    {
+      "number": 61,
+      "answer": "SQL Injection",
+      "searchTags": ["sql injection", "sqli"],
+      "hints": [
+        "A long-standing entry on lists of web security risks",
+        "Happens when user input is trusted too much",
+        "Typing ' OR '1'='1 into a login form is the famous demonstration",
+        "Prevented with parameterized queries (prepared statements)",
+        "An attack that slips malicious database commands into an application's query"
+      ]
+    },
+    {
+      "number": 62,
+      "answer": "Unit Testing",
+      "searchTags": ["unit testing", "unit test", "unit tests"],
+      "hints": [
+        "A habit that makes it safer to change code later",
+        "Usually automated and expected to run in milliseconds",
+        "Often follows the pattern arrange, act, assert",
+        "Dependencies are replaced with mocks or stubs to keep things isolated",
+        "Checks the smallest pieces of code, such as single functions, in isolation; JUnit and pytest are common tools"
+      ]
+    },
+    {
+      "number": 63,
+      "answer": "Continuous Integration",
+      "searchTags": ["continuous integration", "ci", "ci/cd"],
+      "hints": [
+        "A team practice that catches problems early",
+        "Relies on a server that reacts whenever someone pushes code",
+        "Each change triggers an automated build and test run",
+        "GitHub Actions and Jenkins are popular tools for it",
+        "The \"CI\" in CI/CD: merging everyone's work into the main branch frequently"
+      ]
+    },
+    {
+      "number": 64,
+      "answer": "Microservices",
+      "searchTags": ["microservices", "microservice", "microservice architecture"],
+      "hints": [
+        "A way of organising a large application",
+        "Lets teams deploy their parts independently",
+        "Trades simple function calls for network calls, along with their failures",
+        "The opposite of a monolith",
+        "An architecture made of many small, independently deployable services that talk over APIs"
+      ]
+    },
+    {
+      "number": 65,
+      "answer": "JSON",
+      "searchTags": ["json", "javascript object notation"],
+      "hints": [
+        "A text format that both people and programs can read",
+        "Largely replaced XML in web APIs",
+        "Supports strings, numbers, booleans, null, arrays and objects, but no comments",
+        "Keys must be wrapped in double quotes",
+        "Stands for JavaScript Object Notation"
+      ]
+    },
+    {
+      "number": 66,
+      "answer": "Turing Machine",
+      "searchTags": ["turing machine"],
+      "hints": [
+        "An imaginary device from 1936",
+        "Simple enough to describe on one page, yet able to compute anything a modern computer can",
+        "Used to prove that the halting problem cannot be solved",
+        "Consists of an infinite tape, a read/write head and a table of rules",
+        "Named after the British mathematician Alan, who also worked at Bletchley Park"
+      ]
+    },
+    {
+      "number": 67,
+      "answer": "Closure",
+      "searchTags": ["closure", "closures", "lexical closure"],
+      "hints": [
+        "A programming feature that lets behaviour carry data along with it",
+        "Common in JavaScript, Python and functional languages",
+        "Often used to make private counters or configured callbacks",
+        "Works because inner functions keep access to their surrounding scope",
+        "A function bundled with the variables it captured, even after the outer function has returned"
+      ]
+    },
+    {
+      "number": 68,
+      "answer": "File System",
+      "searchTags": ["file system", "filesystem", "ntfs", "ext4"],
+      "hints": [
+        "Something every operating system needs but few users think about",
+        "Decides how data is laid out on a disk",
+        "Tracks names, sizes, permissions and which blocks belong together",
+        "Journaling helps it recover after a power cut",
+        "NTFS, ext4 and APFS are examples; it organises files and directories"
+      ]
+    },
+    {
+      "number": 69,
+      "answer": "Overfitting",
+      "searchTags": ["overfitting", "overfit", "over-fitting"],
+      "hints": [
+        "A problem that makes results look better than they really are",
+        "Comes up when training machine learning models",
+        "Regularization, dropout and more data all help reduce it",
+        "The sign: training accuracy keeps rising while validation accuracy falls",
+        "When a model memorises the noise in its training data and fails to generalise"
+      ]
+    },
+    {
+      "number": 70,
+      "answer": "Router",
+      "searchTags": ["router", "routers"],
+      "hints": [
+        "A piece of hardware found in most homes",
+        "Works at layer 3 of the OSI model",
+        "Keeps a table that tells it where to send each packet next",
+        "The home version usually performs NAT and includes a Wi-Fi access point",
+        "Forwards packets between different networks, unlike a switch, which works within one"
+      ]
     }
   ]
 }

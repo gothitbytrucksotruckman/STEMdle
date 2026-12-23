@@ -600,6 +600,246 @@
         "Older recipes were tin-lead; modern lead-free ones are mostly tin, silver and copper",
         "Joining components to a PCB by melting a filler metal (solder) around the joint to form an electrical and mechanical bond"
       ]
+    },
+    {
+      "number": 51,
+      "answer": "Electric Field",
+      "searchTags": ["electric field", "e-field", "e field"],
+      "hints": [
+        "Something invisible that surrounds certain objects",
+        "Measured in volts per metre",
+        "Drawn as lines pointing away from positive and towards negative",
+        "Zero inside a conductor in electrostatic equilibrium",
+        "The force per unit charge at a point in space, written as E"
+      ]
+    },
+    {
+      "number": 52,
+      "answer": "Coulomb's Law",
+      "searchTags": ["coulomb's law", "coulombs law", "coulomb"],
+      "hints": [
+        "A rule from the 1780s about forces at a distance",
+        "Has the same form as Newton's law of gravitation",
+        "Doubling the distance cuts the force to a quarter",
+        "Found experimentally with a torsion balance",
+        "F = kq₁q₂/r²: the force between two point charges"
+      ]
+    },
+    {
+      "number": 53,
+      "answer": "Superposition Theorem",
+      "searchTags": ["superposition theorem", "superposition", "superposition principle"],
+      "hints": [
+        "A technique for simplifying circuit analysis",
+        "Useful when a circuit has more than one source",
+        "Only valid for linear circuits, and it cannot be applied directly to power",
+        "Replace the other voltage sources with shorts and the current sources with opens",
+        "Work out the effect of each source alone, then add the results together"
+      ]
+    },
+    {
+      "number": 54,
+      "answer": "Decibel",
+      "searchTags": ["decibel", "decibels", "db"],
+      "hints": [
+        "A unit that is really a comparison",
+        "Uses a logarithmic scale",
+        "A doubling of power is about 3 of these",
+        "Also used to describe how loud a sound is",
+        "Written dB; ten times the base-10 logarithm of a power ratio"
+      ]
+    },
+    {
+      "number": 55,
+      "answer": "Modulation",
+      "searchTags": ["modulation", "am", "fm", "amplitude modulation", "frequency modulation"],
+      "hints": [
+        "Essential for sending information over long distances",
+        "Radio stations are named after two types of it",
+        "Digital versions include QAM and PSK",
+        "Reversed at the receiver to recover the message",
+        "Varying the amplitude, frequency or phase of a carrier wave to carry a signal"
+      ]
+    },
+    {
+      "number": 56,
+      "answer": "Antenna",
+      "searchTags": ["antenna", "antennas", "aerial", "dipole"],
+      "hints": [
+        "A component found in every phone, often several times over",
+        "Its ideal size depends on the wavelength",
+        "The simplest useful version is a half-wave dipole",
+        "Described by its gain and radiation pattern",
+        "Converts electrical signals into radio waves and back again"
+      ]
+    },
+    {
+      "number": 57,
+      "answer": "Nyquist Theorem",
+      "searchTags": ["nyquist theorem", "nyquist", "nyquist-shannon", "sampling theorem", "nyquist rate"],
+      "hints": [
+        "A rule that sets a minimum speed for digitising signals",
+        "Explains why CDs use 44.1 kHz",
+        "Breaking it causes aliasing",
+        "An anti-aliasing filter helps a system obey it",
+        "Sample at more than twice the highest frequency in the signal"
+      ]
+    },
+    {
+      "number": 58,
+      "answer": "Fourier Transform",
+      "searchTags": ["fourier transform", "fourier", "fft"],
+      "hints": [
+        "A mathematical tool used in audio, imaging and radio",
+        "Its fast computer version was popularised in 1965",
+        "Turns a square wave into a set of odd harmonics",
+        "Lets you see a signal as a spectrum",
+        "Converts a signal from the time domain to the frequency domain"
+      ]
+    },
+    {
+      "number": 59,
+      "answer": "PID Controller",
+      "searchTags": ["pid controller", "pid", "pid control"],
+      "hints": [
+        "Found in ovens, drones and factory automation",
+        "Continuously works to shrink an error",
+        "Has three gains that must be tuned, for example by the Ziegler-Nichols method",
+        "One part reacts to the present, one to the past and one to the trend",
+        "Its letters stand for proportional, integral and derivative"
+      ]
+    },
+    {
+      "number": 60,
+      "answer": "Skin Effect",
+      "searchTags": ["skin effect", "skin depth"],
+      "hints": [
+        "Something that makes a wire behave as if it were thinner",
+        "Has no influence on steady DC",
+        "Gets stronger as frequency increases",
+        "Litz wire is designed to reduce it",
+        "The tendency of alternating current to flow near a conductor's surface"
+      ]
+    },
+    {
+      "number": 61,
+      "answer": "Hall Effect",
+      "searchTags": ["hall effect", "hall sensor", "hall effect sensor"],
+      "hints": [
+        "Discovered in 1879 by an American physicist",
+        "Used in sensors that detect position, speed and current without contact",
+        "Can reveal whether a semiconductor is n-type or p-type",
+        "Requires a current and a magnetic field at right angles",
+        "A voltage appears across a conductor, perpendicular to both the current and the field"
+      ]
+    },
+    {
+      "number": 62,
+      "answer": "Eddy Current",
+      "searchTags": ["eddy current", "eddy currents"],
+      "hints": [
+        "Can be a nuisance or a useful tool",
+        "Slows a magnet falling through a copper pipe",
+        "Induction cooktops use it to heat pans",
+        "Transformer cores are built from thin laminations to limit it",
+        "A swirling loop of current induced in a solid conductor by a changing magnetic field"
+      ]
+    },
+    {
+      "number": 63,
+      "answer": "Optocoupler",
+      "searchTags": ["optocoupler", "opto-isolator", "optoisolator", "photocoupler"],
+      "hints": [
+        "A small component that keeps two circuits apart",
+        "Protects a microcontroller from dangerous voltages",
+        "Common in the feedback path of switching power supplies",
+        "Has no electrical connection between its input and output",
+        "Sends a signal as light, from an LED to a phototransistor in one package"
+      ]
+    },
+    {
+      "number": 64,
+      "answer": "Voltage Divider",
+      "searchTags": ["voltage divider", "potential divider"],
+      "hints": [
+        "One of the first circuits that students learn",
+        "A potentiometer can act as an adjustable one",
+        "Often used to read sensors or scale a signal down for an ADC",
+        "Its output drops when a load is connected",
+        "Two series resistors giving Vout = Vin × R2/(R1 + R2)"
+      ]
+    },
+    {
+      "number": 65,
+      "answer": "Zener Diode",
+      "searchTags": ["zener diode", "zener"],
+      "hints": [
+        "A component used as a simple reference",
+        "Always used with a series resistor to limit the current",
+        "Named after an American physicist",
+        "Unlike its ordinary relatives, it is meant to operate in reverse breakdown",
+        "Holds a nearly constant voltage when reverse biased, so it works as a basic regulator"
+      ]
+    },
+    {
+      "number": 66,
+      "answer": "Buck Converter",
+      "searchTags": ["buck converter", "step-down converter", "buck", "buck regulator"],
+      "hints": [
+        "Used on nearly every computer motherboard",
+        "Far more efficient than a linear regulator for large voltage drops",
+        "Contains a switch, a diode or second switch, an inductor and a capacitor",
+        "Its ideal output equals the input multiplied by the duty cycle",
+        "A switching DC-DC circuit that steps voltage down, the opposite of a boost"
+      ]
+    },
+    {
+      "number": 67,
+      "answer": "FPGA",
+      "searchTags": ["fpga", "field programmable gate array", "field-programmable gate array"],
+      "hints": [
+        "A chip that has no fixed job when it leaves the factory",
+        "Used for prototyping processors and for low-latency trading",
+        "Configured with Verilog or VHDL",
+        "Made of lookup tables, flip-flops and programmable routing",
+        "Stands for Field-Programmable Gate Array"
+      ]
+    },
+    {
+      "number": 68,
+      "answer": "Crystal Oscillator",
+      "searchTags": ["crystal oscillator", "quartz crystal", "crystal", "xtal"],
+      "hints": [
+        "Keeps digital systems in step",
+        "Your wristwatch probably contains one running at 32,768 Hz",
+        "Depends on the piezoelectric effect",
+        "Much more stable than an RC timing circuit",
+        "Uses a vibrating piece of quartz to produce a precise clock signal"
+      ]
+    },
+    {
+      "number": 69,
+      "answer": "Thermistor",
+      "searchTags": ["thermistor", "ntc", "ptc", "ntc thermistor"],
+      "hints": [
+        "A cheap component found in battery packs and 3D printers",
+        "Its response is strongly non-linear",
+        "Often modelled with the Steinhart-Hart equation",
+        "Comes in NTC and PTC types",
+        "A resistor whose value changes strongly with temperature"
+      ]
+    },
+    {
+      "number": 70,
+      "answer": "Superconductor",
+      "searchTags": ["superconductor", "superconductors", "superconductivity", "superconducting"],
+      "hints": [
+        "A material state first observed in mercury in 1911",
+        "Used in the magnets of MRI scanners",
+        "Usually demands extreme cooling",
+        "Expels magnetic fields, which can make a magnet levitate",
+        "Has exactly zero electrical resistance below a critical temperature"
+      ]
     }
   ]
 }

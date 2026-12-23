@@ -600,6 +600,246 @@
         "Unlike a simple flow sheet, it shows instrumentation and control details",
         "Piping and Instrumentation Diagram: a detailed engineering drawing of a process's piping, equipment and control instruments"
       ]
+    },
+    {
+      "number": 51,
+      "answer": "Le Chatelier's Principle",
+      "searchTags": ["le chatelier's principle", "le chateliers principle", "le chatelier", "lechatelier"],
+      "hints": [
+        "A rule that predicts a direction, not an amount",
+        "Explains why some processes run at very high pressure",
+        "Named after a French chemist",
+        "Used to choose conditions in ammonia synthesis",
+        "A system at equilibrium shifts to counteract any change imposed on it"
+      ]
+    },
+    {
+      "number": 52,
+      "answer": "Arrhenius Equation",
+      "searchTags": ["arrhenius equation", "arrhenius"],
+      "hints": [
+        "A formula from 1889 that links two important quantities",
+        "Its plot gives a straight line when you use logarithms and reciprocals",
+        "Explains why food lasts longer in the fridge",
+        "Contains a pre-exponential factor",
+        "k = A·exp(−Ea/RT): how a rate constant depends on temperature"
+      ]
+    },
+    {
+      "number": 53,
+      "answer": "Exothermic Reaction",
+      "searchTags": ["exothermic reaction", "exothermic"],
+      "hints": [
+        "Something that can run away if it is not controlled",
+        "Hand warmers rely on it",
+        "Has a negative enthalpy change",
+        "Large reactors often need cooling jackets because of it",
+        "A chemical change that releases heat; the opposite of endothermic"
+      ]
+    },
+    {
+      "number": 54,
+      "answer": "Titration",
+      "searchTags": ["titration", "titrate", "acid-base titration"],
+      "hints": [
+        "A classic laboratory technique",
+        "Requires patience near the end",
+        "Uses a burette and often a colour-changing indicator",
+        "Finishes at the equivalence point",
+        "Finds an unknown concentration by adding a measured volume of a known solution"
+      ]
+    },
+    {
+      "number": 55,
+      "answer": "Buffer Solution",
+      "searchTags": ["buffer solution", "buffer", "buffers", "ph buffer"],
+      "hints": [
+        "Something your blood depends on",
+        "Made from a weak acid and its conjugate base, or the reverse",
+        "Calculated with the Henderson-Hasselbalch equation",
+        "Has a limited capacity before it stops working",
+        "Resists changes in pH when small amounts of acid or base are added"
+      ]
+    },
+    {
+      "number": 56,
+      "answer": "Solubility",
+      "searchTags": ["solubility", "soluble", "solubility product", "ksp"],
+      "hints": [
+        "A property that usually depends on temperature",
+        "For gases in water, it falls as the water warms up",
+        "\"Like dissolves like\" is a rule of thumb for it",
+        "Exceeding it can cause a precipitate or crystals",
+        "The maximum amount of solute that dissolves in a given amount of solvent"
+      ]
+    },
+    {
+      "number": 57,
+      "answer": "Oxidation",
+      "searchTags": ["oxidation", "oxidise", "oxidize", "redox"],
+      "hints": [
+        "A process that always happens together with its opposite",
+        "Occurs at the anode of any electrochemical cell",
+        "Does not require oxygen, despite how it sounds",
+        "The first half of the mnemonic OIL RIG",
+        "The loss of electrons by a substance"
+      ]
+    },
+    {
+      "number": 58,
+      "answer": "Cooling Tower",
+      "searchTags": ["cooling tower", "cooling towers"],
+      "hints": [
+        "A large piece of utility equipment on many plants",
+        "The visible plume is water vapour and droplets, not smoke",
+        "Its limit is the wet-bulb temperature of the air",
+        "The hyperbolic concrete type is a symbol of power stations",
+        "Rejects waste heat by evaporating a small part of the circulating water"
+      ]
+    },
+    {
+      "number": 59,
+      "answer": "Cyclone Separator",
+      "searchTags": ["cyclone separator", "cyclone", "cyclones", "cyclonic separator"],
+      "hints": [
+        "A cleaning device with no moving parts",
+        "Some bagless vacuum cleaners use the same idea",
+        "Struggles with very fine particles",
+        "Has a cone-shaped lower section where solids drop out",
+        "Spins gas in a vortex so that dust is thrown to the wall"
+      ]
+    },
+    {
+      "number": 60,
+      "answer": "Centrifuge",
+      "searchTags": ["centrifuge", "centrifuges", "centrifugation"],
+      "hints": [
+        "A machine that speeds up something gravity already does",
+        "Used in blood labs, dairies and uranium enrichment",
+        "Performance is quoted in multiples of g",
+        "Must be carefully balanced before it starts",
+        "Spins samples at high speed to separate components by density"
+      ]
+    },
+    {
+      "number": 61,
+      "answer": "Boiler",
+      "searchTags": ["boiler", "boilers", "steam boiler"],
+      "hints": [
+        "A utility unit that needs strict safety rules",
+        "Its feedwater is treated to prevent scale",
+        "Comes in fire-tube and water-tube designs",
+        "Regular blowdown removes dissolved solids",
+        "A closed vessel that burns fuel to turn water into steam"
+      ]
+    },
+    {
+      "number": 62,
+      "answer": "Flash Drum",
+      "searchTags": ["flash drum", "flash", "flash vessel", "flash separator", "knockout drum", "flash distillation"],
+      "hints": [
+        "One of the simplest pieces of separation equipment",
+        "Gives a single equilibrium stage",
+        "Often solved with the Rachford-Rice equation",
+        "The feed usually passes through a throttling valve first",
+        "A vessel where a sudden pressure drop partly vaporises a liquid, splitting vapour from liquid"
+      ]
+    },
+    {
+      "number": 63,
+      "answer": "McCabe-Thiele Method",
+      "searchTags": ["mccabe-thiele method", "mccabe-thiele", "mccabe thiele"],
+      "hints": [
+        "A graphical technique published in 1925",
+        "Assumes constant molar overflow",
+        "Starts with an equilibrium curve and a 45° line",
+        "Involves drawing operating lines and a q-line",
+        "Step off the stairs to count the theoretical stages in a binary distillation column"
+      ]
+    },
+    {
+      "number": 64,
+      "answer": "Fick's Law",
+      "searchTags": ["fick's law", "ficks law", "fick", "fick's first law"],
+      "hints": [
+        "Named after a German physiologist",
+        "Has the same form as Fourier's law for heat",
+        "Comes in a first version for steady state and a second for changes over time",
+        "The minus sign shows that movement goes from high to low concentration",
+        "J = −D(dc/dx): diffusive flux is proportional to the concentration gradient"
+      ]
+    },
+    {
+      "number": 65,
+      "answer": "Leaching",
+      "searchTags": ["leaching", "leach", "solid-liquid extraction"],
+      "hints": [
+        "Brewing coffee is an everyday example",
+        "Used to recover gold and copper from ore",
+        "Can also be an environmental problem at landfills",
+        "Works faster with smaller particles and warmer solvent",
+        "Dissolving a soluble component out of a solid with a liquid"
+      ]
+    },
+    {
+      "number": 66,
+      "answer": "Emulsion",
+      "searchTags": ["emulsion", "emulsions", "emulsify"],
+      "hints": [
+        "Something you can find in the fridge",
+        "Usually unstable, and separates given enough time",
+        "Milk and mayonnaise are both examples",
+        "Needs a stabiliser such as lecithin to last",
+        "Tiny droplets of one liquid dispersed in another that it does not mix with"
+      ]
+    },
+    {
+      "number": 67,
+      "answer": "Surfactant",
+      "searchTags": ["surfactant", "surfactants", "detergent", "surface active agent"],
+      "hints": [
+        "Found in soap, shampoo and paint",
+        "Your lungs make a natural one",
+        "Its molecules have one end that likes water and one that avoids it",
+        "Forms micelles above a critical concentration",
+        "A substance that lowers surface tension; its name is short for \"surface active agent\""
+      ]
+    },
+    {
+      "number": 68,
+      "answer": "Supercritical Fluid",
+      "searchTags": ["supercritical fluid", "supercritical", "supercritical co2", "scf"],
+      "hints": [
+        "A state that is neither one thing nor the other",
+        "Used to decaffeinate coffee without toxic solvents",
+        "Diffuses like a gas but dissolves like a liquid",
+        "Carbon dioxide reaches it above about 31 °C and 74 bar",
+        "A substance above both its critical temperature and critical pressure"
+      ]
+    },
+    {
+      "number": 69,
+      "answer": "Contact Process",
+      "searchTags": ["contact process", "sulfuric acid production", "sulphuric acid production"],
+      "hints": [
+        "An industrial route to one of the world's most-produced chemicals",
+        "Relies on a vanadium(V) oxide catalyst",
+        "Its product gas is absorbed in concentrated acid, because plain water would form a mist",
+        "Includes the reversible step 2SO₂ + O₂ ⇌ 2SO₃",
+        "The standard way to make sulfuric acid"
+      ]
+    },
+    {
+      "number": 70,
+      "answer": "Zeolite",
+      "searchTags": ["zeolite", "zeolites", "molecular sieve"],
+      "hints": [
+        "A material that can be mined or made in a lab",
+        "Used in detergents, water softeners and oil refining",
+        "Often called a molecular sieve",
+        "Its huge internal surface makes it a good cracking catalyst",
+        "A crystalline aluminosilicate full of tiny uniform pores"
+      ]
     }
   ]
 }

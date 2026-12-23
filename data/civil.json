@@ -600,6 +600,246 @@
         "The Golden Gate Bridge and the Akashi Kaikyō Bridge are famous examples",
         "A bridge in which the deck is hung from cables suspended between towers, with the cables carrying the load in tension"
       ]
+    },
+    {
+      "number": 51,
+      "answer": "Slump Test",
+      "searchTags": ["slump test", "slump", "concrete slump test", "abrams cone"],
+      "hints": [
+        "A quick check done on site before a pour",
+        "Needs only a simple mould, a rod and a ruler",
+        "Uses a 300 mm high metal cone filled in three layers",
+        "Tells you about workability, not strength",
+        "Lift the cone and measure how far the fresh concrete sinks"
+      ]
+    },
+    {
+      "number": 52,
+      "answer": "Keystone",
+      "searchTags": ["keystone", "key stone"],
+      "hints": [
+        "A single piece with a very important position",
+        "Often decorated in classical buildings",
+        "Usually the last one to be placed",
+        "Has a wedge shape",
+        "The central stone at the top of an arch that locks the others in place"
+      ]
+    },
+    {
+      "number": 53,
+      "answer": "Buttress",
+      "searchTags": ["buttress", "flying buttress", "buttresses"],
+      "hints": [
+        "A feature that let builders make taller walls",
+        "Common on old churches and some dams",
+        "Resists sideways thrust",
+        "The \"flying\" version is an icon of Gothic cathedrals such as Notre-Dame",
+        "A support projecting from a wall to brace it"
+      ]
+    },
+    {
+      "number": 54,
+      "answer": "Girder",
+      "searchTags": ["girder", "girders", "plate girder", "box girder"],
+      "hints": [
+        "A main member in many bridges and buildings",
+        "Can be built up from plates welded together",
+        "The box type resists twisting well",
+        "Smaller members rest on it and pass their loads to it",
+        "A large primary beam that supports other beams"
+      ]
+    },
+    {
+      "number": 55,
+      "answer": "Aqueduct",
+      "searchTags": ["aqueduct", "aqueducts"],
+      "hints": [
+        "A type of structure strongly linked to ancient Rome",
+        "Depends on a slight, constant downhill gradient",
+        "The Pont du Gard in France is a famous example",
+        "Some later ones carry canal boats across valleys",
+        "A channel or bridge built to carry water over a long distance"
+      ]
+    },
+    {
+      "number": 56,
+      "answer": "Tunnel",
+      "searchTags": ["tunnel", "tunnels", "tunnelling", "tunneling", "tbm"],
+      "hints": [
+        "A project where the ground itself is the main risk",
+        "Ventilation and fire safety are major design concerns",
+        "Can be made by drill and blast, cut and cover, or a giant boring machine",
+        "The one under the English Channel is about 50 km long",
+        "An underground passage for a road, railway or utility"
+      ]
+    },
+    {
+      "number": 57,
+      "answer": "Roundabout",
+      "searchTags": ["roundabout", "traffic circle", "rotary"],
+      "hints": [
+        "A design that reduces severe crashes",
+        "Has fewer conflict points than a crossroads",
+        "Works without traffic lights in most cases",
+        "Entering drivers give way to those already circulating",
+        "A circular junction where traffic flows one way around a central island"
+      ]
+    },
+    {
+      "number": 58,
+      "answer": "Cable-Stayed Bridge",
+      "searchTags": ["cable-stayed bridge", "cable stayed bridge", "cable-stayed"],
+      "hints": [
+        "A modern-looking solution for medium to long spans",
+        "Can be built outwards from each tower without falsework",
+        "The Millau Viaduct is a famous example",
+        "Its supporting lines often form a fan or harp pattern",
+        "The deck hangs directly from towers by straight, inclined cables, with no main suspension cable"
+      ]
+    },
+    {
+      "number": 59,
+      "answer": "Caisson",
+      "searchTags": ["caisson", "caissons", "pneumatic caisson"],
+      "hints": [
+        "Used to build in places where water is in the way",
+        "The Brooklyn Bridge towers stand on two of them",
+        "Workers in the pressurised type suffered from \"the bends\"",
+        "Sunk into place by digging out the soil beneath it",
+        "A large watertight box or cylinder that becomes part of a deep foundation"
+      ]
+    },
+    {
+      "number": 60,
+      "answer": "Cofferdam",
+      "searchTags": ["cofferdam", "coffer dam"],
+      "hints": [
+        "A temporary structure that is usually removed afterwards",
+        "Lets crews work on a riverbed without diving",
+        "Often made from interlocking sheet piles",
+        "Needs pumps running to keep the inside dry",
+        "A temporary enclosure built in water and pumped out to create a dry work area"
+      ]
+    },
+    {
+      "number": 61,
+      "answer": "Standard Penetration Test",
+      "searchTags": ["standard penetration test", "spt", "n-value", "spt n-value"],
+      "hints": [
+        "Common fieldwork before designing a foundation",
+        "Carried out inside a borehole",
+        "Uses a 63.5 kg hammer dropped 760 mm",
+        "Counts the blows needed to drive a sampler the last 300 mm",
+        "Abbreviated SPT; its result is the soil's N-value"
+      ]
+    },
+    {
+      "number": 62,
+      "answer": "Water Table",
+      "searchTags": ["water table", "groundwater table", "groundwater level", "phreatic surface"],
+      "hints": [
+        "Something that rises and falls with the seasons",
+        "Wells must reach below it to be useful",
+        "Lowered by dewatering before a deep excavation",
+        "Pore pressure is zero (atmospheric) along it",
+        "The underground surface below which the soil is saturated"
+      ]
+    },
+    {
+      "number": 63,
+      "answer": "Geotextile",
+      "searchTags": ["geotextile", "geotextiles", "geofabric", "filter fabric"],
+      "hints": [
+        "A thin product that improves how soil performs",
+        "Placed under roads, behind walls and around drains",
+        "Can separate, filter, reinforce or protect",
+        "Comes in woven and non-woven forms, usually polypropylene or polyester",
+        "A permeable fabric used in the ground"
+      ]
+    },
+    {
+      "number": 64,
+      "answer": "Scaffolding",
+      "searchTags": ["scaffolding", "scaffold", "scaffolds"],
+      "hints": [
+        "Seen on nearly every building site, yet never part of the finished building",
+        "Made from bamboo in some parts of Asia",
+        "Needs regular inspection, guard rails and toe boards",
+        "Tied to the façade so that it does not fall away",
+        "A temporary framework that gives workers access and a platform at height"
+      ]
+    },
+    {
+      "number": 65,
+      "answer": "Levee",
+      "searchTags": ["levee", "levees", "dyke", "dike", "flood bank", "embankment"],
+      "hints": [
+        "Protects land that would otherwise be underwater",
+        "Can fail by overtopping, seepage or erosion",
+        "Several failed in New Orleans during Hurricane Katrina",
+        "Runs alongside a river rather than across it",
+        "A raised earth embankment that keeps floodwater out; also called a dyke"
+      ]
+    },
+    {
+      "number": 66,
+      "answer": "Contour Line",
+      "searchTags": ["contour line", "contour lines", "contour", "contours"],
+      "hints": [
+        "Something you read on a map",
+        "Never cross each other, except at an overhanging cliff",
+        "Close together means steep, far apart means flat",
+        "Used to estimate cut and fill volumes",
+        "Joins points of equal elevation"
+      ]
+    },
+    {
+      "number": 67,
+      "answer": "Base Isolation",
+      "searchTags": ["base isolation", "base isolator", "seismic isolation"],
+      "hints": [
+        "A way to protect hospitals and historic buildings",
+        "Lengthens a structure's natural period",
+        "Often uses rubber and steel bearings with a lead core",
+        "Needs a gap around the building so that it can move",
+        "Separates a building from its foundation so that earthquake shaking is not passed up"
+      ]
+    },
+    {
+      "number": 68,
+      "answer": "Wind Load",
+      "searchTags": ["wind load", "wind loads", "wind loading"],
+      "hints": [
+        "A force that matters more the taller you build",
+        "Can push on one side and pull on the other",
+        "Models are tested in tunnels to measure it",
+        "Grows with the square of speed",
+        "The lateral pressure of moving air on a structure"
+      ]
+    },
+    {
+      "number": 69,
+      "answer": "BIM",
+      "searchTags": ["bim", "building information modeling", "building information modelling", "revit"],
+      "hints": [
+        "Changed how architects, engineers and contractors share work",
+        "Helps find clashes before anything is built",
+        "Revit is a well-known tool for it",
+        "More than 3D geometry: objects carry data on material, cost and schedule",
+        "Stands for Building Information Modelling"
+      ]
+    },
+    {
+      "number": 70,
+      "answer": "Masonry",
+      "searchTags": ["masonry", "brickwork", "blockwork", "brick"],
+      "hints": [
+        "One of the oldest forms of construction",
+        "Strong in compression, weak in tension",
+        "Units are laid in patterns called bonds",
+        "Performs badly in earthquakes unless reinforced",
+        "Building with bricks, blocks or stone, usually joined by mortar"
+      ]
     }
   ]
 }

@@ -600,6 +600,246 @@
         "Described by a ratio: underdamped systems overshoot, critically damped ones return fastest without overshoot",
         "The dissipation of energy in a vibrating system through friction or viscous effects, reducing oscillation amplitude; shock absorbers are common examples"
       ]
+    },
+    {
+      "number": 51,
+      "answer": "Poisson's Ratio",
+      "searchTags": ["poisson's ratio", "poissons ratio", "poisson ratio", "poisson"],
+      "hints": [
+        "A dimensionless material property",
+        "About 0.3 for most metals",
+        "Nearly 0.5 for rubber and close to zero for cork",
+        "Describes why a stretched bar gets thinner",
+        "Negative lateral strain divided by axial strain, named after a French mathematician"
+      ]
+    },
+    {
+      "number": 52,
+      "answer": "Stress Concentration",
+      "searchTags": ["stress concentration", "stress raiser", "stress riser", "kt"],
+      "hints": [
+        "A reason parts fail at loads that look safe on paper",
+        "Worse at sharp corners, notches and holes",
+        "Adding a fillet with a generous radius reduces it",
+        "Reaches a factor of 3 at the edge of a small circular hole in a wide plate under tension",
+        "A local spot where stress is much higher than the average, described by the factor Kt"
+      ]
+    },
+    {
+      "number": 53,
+      "answer": "Specific Heat",
+      "searchTags": ["specific heat", "specific heat capacity", "heat capacity"],
+      "hints": [
+        "A property that explains why the sea warms and cools more slowly than the land",
+        "Water has an unusually high value, about 4.18 kJ/kg·K",
+        "Gases have two versions, one for constant pressure and one for constant volume",
+        "Appears as c in the equation Q = mcΔT",
+        "The energy needed to raise one kilogram of a substance by one degree"
+      ]
+    },
+    {
+      "number": 54,
+      "answer": "Thermal Expansion",
+      "searchTags": ["thermal expansion", "coefficient of thermal expansion", "cte"],
+      "hints": [
+        "An effect that must be allowed for in rails, pipes and engines",
+        "Bimetallic strips put it to use in simple thermostats",
+        "Invar is an alloy designed to show almost none of it",
+        "Calculated for a bar as ΔL = αLΔT",
+        "The tendency of materials to grow when heated"
+      ]
+    },
+    {
+      "number": 55,
+      "answer": "Radiation",
+      "searchTags": ["radiation", "thermal radiation", "radiative heat transfer"],
+      "hints": [
+        "One of three ways that energy moves from hot to cold",
+        "Shiny surfaces reduce it, matte black ones increase it",
+        "Governed by the Stefan-Boltzmann law, with temperature to the fourth power",
+        "It is how the Sun warms the Earth across empty space",
+        "Heat transfer by electromagnetic waves, with no medium needed"
+      ]
+    },
+    {
+      "number": 56,
+      "answer": "Mach Number",
+      "searchTags": ["mach number", "mach"],
+      "hints": [
+        "A dimensionless number that matters to pilots",
+        "Below about 0.3, air can usually be treated as incompressible",
+        "Equals 1 at the throat of a choked nozzle",
+        "Shock waves appear when it goes above 1",
+        "The ratio of flow speed to the local speed of sound"
+      ]
+    },
+    {
+      "number": 57,
+      "answer": "Cavitation",
+      "searchTags": ["cavitation"],
+      "hints": [
+        "A destructive effect that can sound like gravel in a pipe",
+        "Leaves pitted surfaces on ship propellers and pump impellers",
+        "Engineers check NPSH to avoid it",
+        "Starts where local pressure falls below the liquid's vapour pressure",
+        "The formation and violent collapse of vapour bubbles in a liquid"
+      ]
+    },
+    {
+      "number": 58,
+      "answer": "Nozzle",
+      "searchTags": ["nozzle", "nozzles", "de laval nozzle"],
+      "hints": [
+        "A simple part with no moving pieces",
+        "Found on garden hoses, rockets and jet engines",
+        "Trades pressure for velocity",
+        "The de Laval type narrows and then widens to reach supersonic speed",
+        "A shaped passage that accelerates a fluid; the opposite of a diffuser"
+      ]
+    },
+    {
+      "number": 59,
+      "answer": "Boundary Layer",
+      "searchTags": ["boundary layer"],
+      "hints": [
+        "A thin region that has a large effect on drag",
+        "Ludwig Prandtl introduced the idea in 1904",
+        "Can be laminar or turbulent, and may separate from the surface",
+        "Exists because of viscosity and the no-slip condition",
+        "The layer of fluid next to a wall where velocity rises from zero to the free-stream value"
+      ]
+    },
+    {
+      "number": 60,
+      "answer": "Rivet",
+      "searchTags": ["rivet", "rivets", "riveting"],
+      "hints": [
+        "A joining method that is meant to be permanent",
+        "Thousands of them hold an aircraft's skin together",
+        "The Eiffel Tower has about 2.5 million",
+        "Must be drilled out to be removed",
+        "A metal pin with a head, whose other end is deformed to clamp plates together"
+      ]
+    },
+    {
+      "number": 61,
+      "answer": "Bolt",
+      "searchTags": ["bolt", "bolts", "bolted joint", "screw"],
+      "hints": [
+        "One of the most common machine elements",
+        "Labels such as 8.8 and 10.9 describe its strength",
+        "Tightened to a specified torque to create preload",
+        "A designation such as M10 × 1.5 gives its diameter and pitch",
+        "A threaded fastener normally used with a nut"
+      ]
+    },
+    {
+      "number": 62,
+      "answer": "Belt Drive",
+      "searchTags": ["belt drive", "belt", "v-belt", "timing belt", "belt and pulley"],
+      "hints": [
+        "A quiet way to connect two rotating shafts",
+        "Can slip under overload, which sometimes protects the machine",
+        "Needs correct tension to work well",
+        "Comes in flat, V-shaped and toothed (timing) versions",
+        "Transmits power through a flexible loop running over pulleys"
+      ]
+    },
+    {
+      "number": 63,
+      "answer": "Crankshaft",
+      "searchTags": ["crankshaft", "crank shaft", "crank"],
+      "hints": [
+        "A heavy rotating part, usually forged or cast",
+        "Sits at the bottom of most car engines",
+        "Has counterweights to reduce vibration",
+        "Turned by connecting rods",
+        "Converts the up-and-down motion of pistons into rotation"
+      ]
+    },
+    {
+      "number": 64,
+      "answer": "Differential",
+      "searchTags": ["differential", "diff", "differential gear"],
+      "hints": [
+        "A gear mechanism found in cars",
+        "Without it, tyres would scrub on every turn",
+        "Its weakness is that one wheel on ice can receive all the motion",
+        "Limited-slip and locking versions fix that weakness",
+        "Splits engine torque while letting the left and right wheels turn at different speeds"
+      ]
+    },
+    {
+      "number": 65,
+      "answer": "Planetary Gear",
+      "searchTags": ["planetary gear", "epicyclic gear", "planetary gearbox", "planetary gear set"],
+      "hints": [
+        "A compact way to get a large speed reduction",
+        "Used in automatic transmissions, cordless drills and wind turbines",
+        "Input and output shafts share the same axis",
+        "Different ratios come from holding different members still",
+        "Has a central sun, several planets on a carrier, and an outer ring"
+      ]
+    },
+    {
+      "number": 66,
+      "answer": "Brake",
+      "searchTags": ["brake", "brakes", "disc brake", "drum brake"],
+      "hints": [
+        "A safety-critical system on vehicles and cranes",
+        "Can fade when it gets too hot",
+        "Hybrid cars recover some of the energy it would otherwise waste",
+        "Comes in disc and drum types",
+        "Turns kinetic energy into heat, using friction to slow a machine down"
+      ]
+    },
+    {
+      "number": 67,
+      "answer": "Hydraulics",
+      "searchTags": ["hydraulics", "hydraulic", "hydraulic system"],
+      "hints": [
+        "A way to deliver huge forces from a small package",
+        "Excavators, car lifts and aircraft landing gear depend on it",
+        "Relies on Pascal's law",
+        "Uses a nearly incompressible oil, unlike pneumatics",
+        "Power transmission using pressurised liquid acting on cylinders"
+      ]
+    },
+    {
+      "number": 68,
+      "answer": "3D Printing",
+      "searchTags": ["3d printing", "additive manufacturing", "3d printer", "fdm"],
+      "hints": [
+        "A manufacturing process that needs no mould",
+        "Excellent for prototypes, slow for mass production",
+        "Overhangs often need supports that are removed later",
+        "FDM, SLA and SLS are common types",
+        "Also called additive manufacturing: builds parts layer by layer from a digital model"
+      ]
+    },
+    {
+      "number": 69,
+      "answer": "Forging",
+      "searchTags": ["forging", "forge", "drop forging"],
+      "hints": [
+        "One of the oldest ways to work metal",
+        "Produces parts that are often stronger than cast ones",
+        "Aligns the grain flow with the shape of the part",
+        "Can be done hot or cold, with open or closed dies",
+        "Shaping metal by hammering or pressing, as a blacksmith does"
+      ]
+    },
+    {
+      "number": 70,
+      "answer": "Extrusion",
+      "searchTags": ["extrusion", "extruding", "extruded"],
+      "hints": [
+        "A process that makes long parts with a constant cross-section",
+        "Aluminium window frames are made this way",
+        "Pasta makers and toothpaste tubes show the same idea",
+        "Unlike drawing, the material is pushed rather than pulled",
+        "Forcing material through a die to give it the shape of the opening"
+      ]
     }
   ]
 }

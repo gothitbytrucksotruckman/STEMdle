@@ -35,6 +35,7 @@
     --font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
     --mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
     --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --spring: cubic-bezier(0.34, 1.7, 0.5, 1);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -104,6 +105,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
     min-height: 100dvh;
+    overflow-x: clip; /* views slide in sideways */
     -webkit-font-smoothing: antialiased;
 }
 
@@ -145,6 +147,15 @@ button:disabled {
     display: none !important;
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 /* ---------- Layout ---------- */
 main {
     flex: 1;
@@ -155,7 +166,7 @@ main {
 }
 
 .view {
-    animation: fade-up 0.22s var(--ease);
+    animation: view-in 0.28s var(--ease);
 }
 
 .site-header {
@@ -198,6 +209,90 @@ main {
 }
 
 /* ---------- Buttons ---------- */
+
+/* Keycaps: a solid edge under the face. Hover lifts, press sinks onto the edge, release springs back. */
+.icon-btn,
+.accent-btn,
+.outline-btn,
+.danger-solid-btn,
+.section-card,
+.level-random-btn,
+.level-btn {
+    --depth: 4px;
+    --lift: 0px;
+    --edge: var(--border-strong);
+    position: relative;
+    transform: translateY(calc(var(--lift) * -1));
+    box-shadow: 0 calc(var(--depth) + var(--lift)) 0 var(--edge);
+    touch-action: manipulation;
+    transition:
+        transform 0.3s var(--spring),
+        box-shadow 0.3s var(--spring),
+        background-color 0.15s,
+        border-color 0.15s,
+        color 0.15s;
+}
+
+.icon-btn,
+.level-btn {
+    --depth: 3px;
+}
+
+.accent-btn,
+.level-random-btn:first-child {
+    --edge: color-mix(in srgb, var(--accent) 62%, black);
+}
+
+.danger-solid-btn {
+    --edge: color-mix(in srgb, var(--danger) 62%, black);
+}
+
+@media (hover: hover) {
+    .icon-btn:hover,
+    .accent-btn:hover,
+    .outline-btn:hover,
+    .danger-solid-btn:hover,
+    .section-card:hover,
+    .level-random-btn:hover,
+    .level-btn:hover {
+        --lift: 2px;
+    }
+
+    .icon-btn:hover,
+    .outline-btn:hover,
+    .section-card:hover,
+    .level-random-btn:not(:first-child):hover,
+    .level-btn:hover {
+        --edge: var(--accent);
+    }
+}
+
+.icon-btn:active,
+.accent-btn:active,
+.accent-btn.pressed,
+.outline-btn:active,
+.danger-solid-btn:active,
+.section-card:active,
+.level-random-btn:active,
+.level-btn:active {
+    transform: translateY(var(--depth));
+    box-shadow: 0 0 0 var(--edge);
+    transition-duration: 0.04s;
+}
+
+/* Keep the hit area still while the face moves, or a click near the rim is lost */
+.icon-btn::after,
+.accent-btn::after,
+.outline-btn::after,
+.danger-solid-btn::after,
+.section-card::after,
+.level-random-btn::after,
+.level-btn::after {
+    content: '';
+    position: absolute;
+    inset: calc(var(--depth) * -1 - 1px) 0;
+}
+
 .icon-btn {
     display: inline-grid;
     place-items: center;
@@ -208,7 +303,6 @@ main {
     background: var(--surface);
     color: var(--text);
     font-size: 1.25rem;
-    transition: background-color 0.15s, border-color 0.15s;
 }
 
 .icon-btn:hover {
@@ -231,18 +325,6 @@ main {
     font-size: 0.95rem;
     border-radius: var(--radius-sm);
     border: 1px solid transparent;
-    transition:
-        background-color 0.15s,
-        border-color 0.15s,
-        color 0.15s,
-        transform 0.1s;
-}
-
-.accent-btn:active,
-.outline-btn:active,
-.danger-btn:active,
-.danger-solid-btn:active {
-    transform: scale(0.98);
 }
 
 .accent-btn {
@@ -270,10 +352,18 @@ main {
     color: var(--danger);
     border-color: transparent;
     padding-inline: 0.75rem;
+    transition: background-color 0.15s, transform 0.3s var(--spring);
 }
 
 .danger-btn:hover {
     background: var(--danger-soft);
+}
+
+.danger-btn:active,
+.link-btn:active,
+.sidebar-link:active {
+    transform: scale(0.95);
+    transition-duration: 0.04s;
 }
 
 .danger-solid-btn {
@@ -298,11 +388,19 @@ main {
     color: var(--accent);
     font-weight: 600;
     font-size: 0.95rem;
-    transition: background-color 0.15s;
+    transition: background-color 0.15s, transform 0.3s var(--spring);
+}
+
+.link-btn .icon {
+    transition: transform 0.3s var(--spring);
 }
 
 .link-btn:hover {
     background: var(--accent-soft);
+}
+
+.link-btn:hover .icon {
+    transform: translateX(-4px);
 }
 
 /* ---------- Cards ---------- */
@@ -368,27 +466,20 @@ main {
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    transition:
-        transform 0.18s var(--ease),
-        box-shadow 0.18s var(--ease),
-        border-color 0.18s;
 }
 
 .section-card .icon {
     color: var(--muted);
-    transition: transform 0.18s var(--ease), color 0.18s;
+    transition: transform 0.3s var(--spring), color 0.15s;
 }
 
 .section-card:hover {
-    transform: translateY(-2px);
     border-color: var(--accent);
-    box-shadow: var(--shadow-lift);
 }
 
 .section-card:hover .icon {
     color: var(--accent);
-    transform: translateX(3px);
+    transform: translateX(5px);
 }
 
 /* Last odd card (True Engineer) spans full width */
@@ -435,12 +526,10 @@ main {
     border: 1px solid var(--border);
     background: var(--surface);
     color: var(--accent);
-    box-shadow: var(--shadow);
-    transition:
-        transform 0.18s var(--ease),
-        box-shadow 0.18s var(--ease),
-        background-color 0.15s,
-        border-color 0.15s;
+}
+
+.level-random-btn .icon {
+    transition: transform 0.45s var(--spring);
 }
 
 .level-random-btn:first-child {
@@ -450,9 +539,15 @@ main {
 }
 
 .level-random-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-lift);
     border-color: var(--accent);
+}
+
+.level-random-btn:first-child:hover .icon {
+    transform: scale(1.25) rotate(-8deg);
+}
+
+.level-random-btn:last-child:hover .icon {
+    transform: rotate(180deg);
 }
 
 .level-grid-title {
@@ -462,7 +557,7 @@ main {
 .level-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
-    gap: 0.5rem;
+    gap: 0.75rem 0.5rem;
 }
 
 .level-btn {
@@ -480,10 +575,12 @@ main {
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: var(--radius-sm);
-    transition:
-        background-color 0.15s,
-        border-color 0.15s,
-        color 0.15s;
+}
+
+.level-btn.done {
+    --edge: var(--success);
+    background: var(--success-soft);
+    color: var(--success);
 }
 
 .level-btn small {
@@ -536,7 +633,11 @@ main {
 }
 
 #hints-list li.new-hint {
-    animation: hint-in 0.35s var(--ease);
+    animation: hint-in 0.45s var(--ease);
+}
+
+#hints-list li.new-hint::before {
+    animation: pop 0.45s var(--spring);
 }
 
 #hints-list li.locked-hint {
@@ -580,6 +681,10 @@ main {
     outline: none;
     border-color: var(--accent);
     box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+#search-input.wrong-guess {
+    animation: shake 0.4s ease;
 }
 
 #search-input:disabled {
@@ -662,6 +767,11 @@ main {
 
 #guess-list li:last-child {
     border-bottom: none;
+    animation: fade-up 0.3s var(--ease);
+}
+
+.bump {
+    animation: pop 0.35s var(--spring);
 }
 
 #guess-list .wrong,
@@ -709,6 +819,17 @@ main {
     color: var(--text);
     margin: 0.5rem 0 1rem;
     overflow-wrap: anywhere;
+}
+
+/* Solved answers land letter by letter */
+#result-answer .word {
+    display: inline-block;
+}
+
+#result-answer .letter {
+    display: inline-block;
+    animation: letter-in 0.45s var(--spring) backwards;
+    animation-delay: calc(var(--i) * 35ms);
 }
 
 #result-tier {
@@ -823,7 +944,11 @@ main {
     inset: 0;
     background: var(--overlay);
     z-index: 200;
-    animation: fade 0.2s ease;
+    transition: opacity 0.2s, display 0.2s allow-discrete;
+}
+
+.sidebar-overlay.hidden {
+    opacity: 0;
 }
 
 .sidebar {
@@ -841,7 +966,21 @@ main {
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
-    animation: slide-in-left 0.22s var(--ease);
+    transition: transform 0.28s var(--ease), display 0.28s allow-discrete;
+}
+
+.sidebar.hidden {
+    transform: translateX(-100%);
+}
+
+@starting-style {
+    .sidebar-overlay:not(.hidden) {
+        opacity: 0;
+    }
+
+    .sidebar:not(.hidden) {
+        transform: translateX(-100%);
+    }
 }
 
 .sidebar-title {
@@ -865,7 +1004,7 @@ main {
     border: none;
     border-radius: var(--radius-sm);
     color: var(--text);
-    transition: background-color 0.15s, color 0.15s;
+    transition: background-color 0.15s, color 0.15s, transform 0.3s var(--spring);
 }
 
 .sidebar-link:hover {
@@ -886,7 +1025,7 @@ dialog {
 }
 
 dialog[open] {
-    animation: fade-up 0.2s var(--ease);
+    animation: dialog-in 0.3s var(--spring);
 }
 
 dialog::backdrop {
@@ -906,7 +1045,7 @@ dialog p {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
-    gap: 0.5rem;
+    gap: 0.75rem;
     margin-top: 1.25rem;
 }
 
@@ -936,9 +1075,9 @@ dialog p {
 }
 
 /* ---------- Motion ---------- */
-@keyframes fade {
-    from { opacity: 0; }
-    to { opacity: 1; }
+/* --from is set in showView(): positive going deeper, negative going back */
+@keyframes view-in {
+    from { opacity: 0; transform: translateX(var(--from, 0)); }
 }
 
 @keyframes fade-up {
@@ -947,13 +1086,26 @@ dialog p {
 }
 
 @keyframes hint-in {
-    from { opacity: 0; transform: translateY(-6px); box-shadow: 0 0 0 3px var(--accent); }
-    to { opacity: 1; transform: translateY(0); box-shadow: 0 0 0 0 transparent; }
+    from { clip-path: inset(0 100% 0 0 round 8px); }
+    to { clip-path: inset(0 0 0 0 round 8px); }
 }
 
-@keyframes slide-in-left {
-    from { transform: translateX(-100%); }
-    to { transform: translateX(0); }
+@keyframes pop {
+    from { transform: scale(0.5); }
+}
+
+@keyframes dialog-in {
+    from { opacity: 0; transform: scale(0.92); }
+}
+
+@keyframes letter-in {
+    from { opacity: 0; transform: translateY(0.6em) scale(0.6); }
+}
+
+@keyframes shake {
+    from, 80% { border-color: var(--danger); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -961,6 +1113,7 @@ dialog p {
     *::before,
     *::after {
         animation-duration: 0.01ms !important;
+        animation-delay: 0s !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }

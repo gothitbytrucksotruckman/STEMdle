@@ -41,8 +41,20 @@ function getUrlParam(key) {
   return url.searchParams.get(key);
 }
 
+// Restart a one-shot CSS animation class
+function replay(el, cls) {
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+}
+
 // --- View routing ---
+const VIEW_DEPTH = { 'view-landing': 0, 'view-stats': 1, 'view-levels': 1, 'view-game': 2, 'view-result': 3 };
+
 function showView(id) {
+  const from = document.querySelector('.view:not(.hidden)')?.id;
+  const step = Math.sign(VIEW_DEPTH[id] - (VIEW_DEPTH[from] ?? 0));
+  document.body.style.setProperty('--from', `${step * 28}px`);
   document.querySelectorAll('.view').forEach((v) => v.classList.add('hidden'));
   $(id).classList.remove('hidden');
 
@@ -65,13 +77,13 @@ function getLocalStats() {
   return data ? JSON.parse(data) : [];
 }
 
-function saveLocalResult(sectionId, guesses, solved) {
+function saveLocalResult(sectionId, guesses, solved, answer) {
   const results = getLocalStats();
   const date = localDate();
 
   // Replay prevention isn't strictly enforced in static mode to allow replaying,
   // but we can just save all results for stats.
-  results.push({ section: sectionId, date, guesses, solved: solved ? 1 : 0 });
+  results.push({ section: sectionId, date, guesses, solved: solved ? 1 : 0, answer });
   localStorage.setItem('stemdle_results', JSON.stringify(results));
 }
 
@@ -247,16 +259,22 @@ async function showLevels(section) {
   };
   hero.appendChild(randomBtn);
 
+  // Keyed by answer, not number: True Engineer numbers shift when terms are added
+  const solvedAnswers = new Set(
+    getLocalStats().filter((r) => r.solved && r.section === section.id).map((r) => r.answer)
+  );
+
   [...currentBank].reverse().forEach((term) => {
     const btn = document.createElement('button');
-    btn.className = 'level-btn';
+    const done = solvedAnswers.has(term.answer);
+    btn.className = done ? 'level-btn done' : 'level-btn';
     btn.textContent = `#${term.number}`;
     if (term._section) {
       const small = document.createElement('small');
       small.textContent = term._section;
       btn.appendChild(small);
     }
-    btn.setAttribute('aria-label', `Level ${term.number}${term._section ? `, ${term._section}` : ''}`);
+    btn.setAttribute('aria-label', `Level ${term.number}${term._section ? `, ${term._section}` : ''}${done ? ', solved' : ''}`);
     btn.onclick = () => startGame(section, term);
     grid.appendChild(btn);
   });
@@ -293,7 +311,7 @@ async function startGame(section, term) {
   $('guess-count').textContent = '0';
   $('search-input').value = '';
   $('search-results').innerHTML = '';
-  $('guess-error').textContent = '';
+  clearGuessError();
   $('search-input').disabled = false;
 
   renderHints();
@@ -321,7 +339,7 @@ function renderHints() {
 // --- Search ---
 $('search-input').addEventListener('input', (e) => {
   if (state?.solved || state?.givenUp) return;
-  $('guess-error').textContent = '';
+  clearGuessError();
   const q = e.target.value.trim().toLowerCase();
   const results = $('search-results');
   results.innerHTML = '';
@@ -343,6 +361,7 @@ $('search-input').addEventListener('input', (e) => {
       $('search-input').value = t.answer;
       results.innerHTML = ''; // hide dropdown after selecting
       $('search-input').focus();
+      replay($('submit-guess-btn'), 'bump'); // point at the next step
     };
     results.appendChild(btn);
   });
@@ -364,14 +383,24 @@ $('search-results').addEventListener('keydown', (e) => {
 });
 
 // --- Guess handling ---
+function rejectGuess(message) {
+  $('guess-error').textContent = message;
+  replay($('search-input'), 'wrong-guess');
+  $('search-input').focus();
+}
+
+function clearGuessError() {
+  $('guess-error').textContent = '';
+  $('search-input').classList.remove('wrong-guess');
+}
+
 $('submit-guess-btn').addEventListener('click', () => {
   const val = $('search-input').value.trim();
-  if (!val) return;
+  if (!val) return rejectGuess('Type a term first.');
   // Ensure it's a valid term from the bank
   const isValid = currentBank.some(t => t.answer.toLowerCase() === val.toLowerCase());
   if (!isValid) {
-    $('guess-error').textContent = 'Not in the word list. Pick a term from the suggestions.';
-    return;
+    return rejectGuess('Not in the word list. Pick a term from the suggestions.');
   }
   // Find the canonical casing
   const canonicalAnswer = currentBank.find(t => t.answer.toLowerCase() === val.toLowerCase()).answer;
@@ -382,16 +411,20 @@ $('submit-guess-btn').addEventListener('click', () => {
 $('search-input').addEventListener('keypress', (e) => {
   if (e.key === 'Enter') {
     e.preventDefault();
-    $('submit-guess-btn').click();
+    const btn = $('submit-guess-btn');
+    btn.classList.add('pressed'); // Enter should visibly press the key too
+    setTimeout(() => btn.classList.remove('pressed'), 90);
+    btn.click();
   }
 });
 
 function submitGuess(answer) {
   if (state.solved || state.givenUp) return;
-  if (state.guesses.includes(answer)) return;
+  if (state.guesses.includes(answer)) return rejectGuess(`You already guessed ${answer}.`);
 
   state.guesses.push(answer);
   $('guess-count').textContent = state.guesses.length;
+  replay($('guess-count'), 'bump');
 
   if (answer === currentTerm.answer) {
     state.solved = true;
@@ -410,6 +443,7 @@ function submitGuess(answer) {
 
   $('search-input').value = '';
   $('search-results').innerHTML = '';
+  replay($('search-input'), 'wrong-guess');
   $('search-input').focus();
 }
 
@@ -480,11 +514,21 @@ async function endRound() {
     $('share-btn').classList.add('hidden'); // don't share give-ups
   }
 
-  $('result-answer').textContent = currentTerm.answer;
+  if (state.solved) {
+    let i = 0;
+    const words = currentTerm.answer.split(' ').map((w) =>
+      `<span class="word">${[...w].map((c) =>
+        `<span class="letter" style="--i:${i++}">${c === '&' ? '&amp;' : c}</span>`).join('')}</span>`
+    );
+    // Hidden from screen readers, which would spell it out
+    $('result-answer').innerHTML = `<span aria-hidden="true">${words.join(' ')}</span><span class="sr-only">${currentTerm.answer.replace('&', '&amp;')}</span>`;
+  } else {
+    $('result-answer').textContent = currentTerm.answer;
+  }
   showView('view-result');
 
   // Save result locally
-  saveLocalResult(currentSection.id, state.guesses.length, state.solved);
+  saveLocalResult(currentSection.id, state.guesses.length, state.solved, currentTerm.answer);
 }
 
 // --- Nav ---
